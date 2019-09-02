@@ -6,7 +6,7 @@ The [mosaicomsgtpl](https://github.com/civicrm/org.civicrm.mosaicomsgtpl) extens
     * Versatility - The message templates can be used in many part of CiviCRM, including "Scheduled Reminders", individual/transactional emails, and even the traditional CiviMail UI.
     * Technical Simplicity - The implementation/technology side is fairly thin.
 * __Con__:
-    * The user needs to really understand the workflow (Mosaico Template => Message Template => Scheduled Reminder). Otherwise, they're prone to confusion over (a) editing Mosaico content inside CKEditor and (b) how to manage tokens.
+    * The user needs to really understand the workflow (`Mosaico Template` => `Message Template` => `Scheduled Reminder`). Otherwise, they're prone to confusion over (a) editing Mosaico content inside CKEditor and (b) how to manage tokens.
 
 # (2) Link "Scheduled Reminders" to "Mailings"
 
@@ -19,7 +19,9 @@ The [trackmailing](https://github.com/deepak-srivastava/uk.co.vedaconsulting.mod
     * The user still needs to understand the workflow ("Mailings" => "Scheduled Reminders") - but it's fewer steps.
     * "New/Edit Mailing" UI has scheduling/submission elements that are not sensible for this kind of mailing record.
 * __Comment__:
-    * An incremental way to improve workflow would be to add some more links in the "Scheduled Reminder" page for opening the "New Mailing" / "Edit Mailing" / "View Mailing Stats".
+    * A couple incremental ways to improve this approach:
+        * Add some more links in the "Scheduled Reminder" page for opening the "New Mailing" / "Edit Mailing" / "View Mailing Stats".
+        * Update the "Mailings" UI and data-model to distinguish between normal/one-off mailings and continuous/as-needed/reminder mailings. (Ex: `civicrm_mailing.mailing_type='reminder'`)
 
 # (3) Allow "Message Templates" to have "types"
 
